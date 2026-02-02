@@ -1,0 +1,47 @@
+\documentclass[letterpaper,11pt,reqno]{article}
+\usepackage{paper}
+\bibliographystyle{references}
+
+% Enter paper title to populate PDF metadata:
+\hypersetup{pdftitle={project paper}}
+
+% Enter path to BibTeX file with references:
+\newcommand{\bib}{references.bib}
+
+\begin{document}
+
+% Enter title:
+\title{Research Paper}
+
+% Enter authors:
+\author{First Author, Second Author
+%
+% Enter affiliations and acknowledgements:
+\thanks{First Author: First University. Second Author: Second University. We thank colleagues for helpful comments and discussions. This work was supported by a grant [grant number]; another grant [grant number]; and a foundation.}}
+
+% Enter date:
+\date{Month Year}   
+
+% Enter permanent URL (can be commented out):
+% \available{https://github.com/nvonturk}
+
+\begin{titlepage}
+\maketitle
+
+% Enter abstract:
+This is the abstract. 
+
+\end{titlepage}
+
+% Enter main text:
+\section{Introduction}\label{s:introduction}
+
+\citet{EMM21}
+ 
+\bibliography{\bib}
+\appendix
+
+% Enter appendix text:
+\section{Generic appendix}\label{a:appendix1}
+
+\end{document}

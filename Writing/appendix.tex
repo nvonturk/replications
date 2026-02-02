@@ -1,0 +1,37 @@
+\documentclass[letterpaper,11pt,leqno]{article}
+\usepackage{appendix}
+\bibliographystyle{references}
+
+% Enter appendix title to populate PDF metadata:
+\hypersetup{pdftitle={project_appendix}}
+
+% Enter path to BibTeX file with references:
+\newcommand{\bib}{references.bib}
+
+% Enter main TeX file so references can be used in appendix:
+\externaldocument{paper}
+
+\begin{document}
+
+% Enter title:
+\title{Research Paper: Online Appendices}
+
+% Enter authors:
+\author{First Author, Second Author}
+
+% Enter date:
+\date{Month Year}
+
+% Enter publication journal and permanent URL (can be commented out):
+% \available[Journal]{https://github.com/nvonturk}
+
+\begin{titlepage}
+\maketitle
+\tableofcontents
+\end{titlepage}
+
+% Enter text of online appendix:
+\section{Generic appendix}\label{a:appendix1}
+
+\bibliography{\bib}
+\end{document}
